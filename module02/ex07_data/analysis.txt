@@ -1,0 +1,28 @@
+CLEANING DONE
+- Duplicates removed: 7; 1062 (kept 1040), 1063 (kept 1028), 1064 (kept 1056), 1065 (kept 1045), 1066 (kept 1016), 1067 (kept 1008), 1068 (kept 1039).
+- Trimmed spaces and normalised client names for comparison; standardised planet names.
+- Converted all dates to YYYY-MM-DD; two-digit years 16, 17 and 18 refer to 7416, 7417 and 7418.
+- Removed currency symbols and spaces, converted decimal commas to decimal points; blank revenue values were treated as zero because these clients had no order in 7418.
+- Mapped active/actif/yes to active and inactive/inactif/no to inactive.
+- Matched duplicates by normalised name, planet, last order, revenue and status; checked contact details and retained a nonblank contact when available.
+- Kept both House Stellar entries (1001 and 1061): different planets and contact addresses.
+- Kept all original columns; missing contacts remain blank.
+
+ACTIVE CLIENTS TO FOLLOW UP
+| id | Client | Planet |
+|---|---|---|
+| 1002 | Space Zenith | Betelgeuse V |
+| 1003 | Studio Zenith | Betelgeuse V |
+| 1007 | Gallery Arcturus | Betelgeuse V |
+| 1013 | Studio Celestial | Betelgeuse V |
+| 1017 | Decor Nebula | Ursa Minor Beta |
+| 1020 | Studio Quasar | Ursa Minor Beta |
+| 1022 | Space Comet | Ursa Minor Beta |
+| 1023 | Counter Zenith | Ursa Minor Beta |
+| 1053 | Workshop Eclipse | Han Wavel |
+| 1054 | Boutique of the North | Han Wavel |
+
+RECOMMENDATIONS FOR MAREK
+1. Prioritise Santraginus V and Vogsphere: they generated €246,952.27 and €243,874.30 respectively in 7418.
+2. Give the five largest clients dedicated account follow-up: together they generated €392,945.12, or 37.1% of total 7418 revenue.
+3. Contact the 10 active clients with no order since 7418-01-01. Start with Betelgeuse V and Ursa Minor Beta (4 clients each) and confirm missing contact information before outreach.

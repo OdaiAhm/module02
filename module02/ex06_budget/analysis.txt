@@ -1,0 +1,50 @@
+1. SPENDING BY CATEGORY
+| Category | 3 months ago | 2 months ago | Last month | Total |
+|---|---:|---:|---:|---:|
+| Food | 756.95 | 847.60 | 650.60 | 2255.15 |
+| Housing | 2145.40 | 2152.10 | 2138.60 | 6436.10 |
+| Transport | 224.40 | 268.80 | 224.40 | 717.60 |
+| Insurance | 134.00 | 134.00 | 134.00 | 402.00 |
+| Telecom | 85.00 | 85.00 | 85.00 | 255.00 |
+| Subscriptions | 35.97 | 35.97 | 68.96 | 140.90 |
+| Leisure | 91.00 | 147.90 | 45.00 | 283.90 |
+| Health | 23.80 | 0.00 | 15.40 | 39.20 |
+| Children and school | 0.00 | 240.00 | 197.60 | 437.60 |
+| Moving supplies | 0.00 | 0.00 | 54.90 | 54.90 |
+| Total | 3496.52 | 3911.37 | 3614.46 | 11022.35 |
+
+Only debits are spending; salaries are excluded. All observed debits, including suspected duplicates, remain in the historical totals.
+
+2. ANOMALIES
+| Date | Label | Amount (€) | Problem |
+|---|---|---:|---|
+| 2 months ago, day 14 | Hyperion Supermarket | 132.40 | Two identical debits; check receipts before disputing one |
+| Day 12 of each month | StreamGalaxy | 12.99 | Two debits each month; check for an unwanted second subscription |
+| Last month, day 12 | StreamGalaxy | 15.99 | One charge rose from 12.99 by 3.00 |
+| Day 7 and 8 of each month | Vogon home and Towel home contents | 42.00 + 38.00 | Possible overlapping cover; compare contracts, not proven duplication |
+| Last month, day 14 | Galactic Prime | 29.99 | New recurring subscription; check whether it was wanted |
+
+3. SAVINGS
+| Saving | Calculation | Gain over a year (€) |
+|---|---|---:|
+| Cancel unwanted second StreamGalaxy subscription | 12.99 x 12 | 155.88 |
+| Cancel Galactic Prime if not needed | 29.99 x 12 | 359.88 |
+| Cancel old Light City fitness club | 45.00 x 12 | 540.00 |
+| Total | 155.88 + 359.88 + 540.00 | 1055.76 |
+
+4. MONTHLY BUDGET ON MAGRATHEA
+| Item | Monthly amount (€) | Comment |
+|---|---:|---|
+| Rent | 1650.00 | New rent including charges; no separate old electricity charge |
+| Food | 650.60 | Last month as estimate |
+| Transport fuel | 68.40 | Fuel only; remove Light City parking and passes |
+| Telecom | 85.00 | Broadband and two plans |
+| Insurance | 134.00 | Keep all policies until coverage is checked |
+| Subscriptions | 25.98 | One StreamGalaxy at 15.99 and Babel Music at 9.99 |
+| Health | 15.40 | Last month as estimate |
+| Children and school | 87.60 | School supplies as allowance; remove old canteen |
+| Leisure | 0.00 | Old fitness club removed; no other separate leisure purchase last month |
+| Moving supplies | 0.00 | One-off boxes not carried forward |
+| Total | 2716.98 | Provisional estimate |
+
+Assumptions: no replacement costs for local parking, passes, gym or school canteen are known yet. Check new local costs and what the rent includes. Keep insurance until confirmed.

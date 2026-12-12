@@ -1,0 +1,11 @@
+ITEM 1: A comfy chair for your reading corner
+- Description: Used fabric armchair, still comfortable, with a small mark on one arm. Collection only.
+- Price: 35 EUR
+
+ITEM 2: A little bookshelf with plenty of room
+- Description: Used wooden bookshelf with three shelves. Stable, with a few scratches on the sides.
+- Price: 20 EUR
+
+ITEM 3: A bright desk lamp for late-night work
+- Description: Working desk lamp with an adjustable head. The base has minor signs of use.
+- Price: 15 EUR
